@@ -9,7 +9,7 @@ Created on Mon Aug  3 00:30:08 2026
 tuple
 
 """
-name = ("ali", "hossein", "reza", 1, 2)
+name = ("ali", "hossein", "reza", 1, 2.1)
 
 print(name)
 

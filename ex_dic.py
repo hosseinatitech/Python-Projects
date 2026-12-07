@@ -25,6 +25,8 @@ print(fruit_prices.get("banana"))
 
 
 
+
+
 print("============================")
 """
 name = input("نام: ")
