@@ -20,7 +20,7 @@ file.close()
 print("--------------------")
 
 file = open("test.text" , "a")
-file.write("\nhi python\nhello world")
+file.write("\t hi python\nhello world")
 file.close()
 
 print("--------------------")

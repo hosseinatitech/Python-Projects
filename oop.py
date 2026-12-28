@@ -66,7 +66,7 @@ car2 = car("benz", "belck")
 
 print(car1.berand)
 print(car2.berand)
-
+print(type(car1))
 print(car1.coler)
 
 print("---------------")

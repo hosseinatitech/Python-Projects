@@ -327,6 +327,13 @@ n_list = [x *2 for x in my_list1]
 
 print(n_list)
 
+print("-------------")
+my_list2 = [1, 3, 5, 7, 3.14, 1.2, 5.5]
+
+new_list = [x for x in my_list1 if type(x) == float]
+
+print(new_list)
+
 
 print("---------")
 
@@ -334,9 +341,10 @@ ml = [2, 3, 4, 5, 6, 8]
 
 ml2 = [n for n in ml if n%2 == 0]
 ml3 = ["zoj" if m %2 == 0 else "fard"  for m in ml]
+ml4 = [n for n in ml if n % 2 == 1]
 print(ml2) 
 print(ml3)   
-
+print(ml4)
 print("-------------")
 
 """
@@ -351,8 +359,8 @@ for i in range(6):
         
 print("----------")
 
-for a in range(6):
-    for b in range(6):
+for a in range(10):
+    for b in range(10):
         print(a*b, end="\t")
     print()
 
@@ -526,6 +534,9 @@ while True:
     
     else:
         print("peaintar")
+        
+        
+        
 
     
 

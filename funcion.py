@@ -214,7 +214,7 @@ def tavan(n, t=2):
     javab = 1
     for i in range(t):
         javab *=n
-        return javab
+    return javab
     
 print(tavan(2, 2))
 
